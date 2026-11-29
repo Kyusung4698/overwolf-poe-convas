@@ -508,6 +508,21 @@
         "voteCount": 2,
         "commentCount": 3
     },
+    "cmx1rvlga01pypk36lvysbkl7": {
+        "id": "cmx1rvlga01pypk36lvysbkl7",
+        "title": "PoE2 Campaign timer",
+        "body": "please add separate overlay timer/stopwatch for acts/manual, \nas an example \"awakened poe trade\" had a great timer for PoE1.\nhaving multiple apps running makes alt-tabing awkward",
+        "timeAgo": "19 minutes ago",
+        "comments": [],
+        "user": {
+            "name": "PyroPony •"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 1,
+        "commentCount": 0
+    },
     "cmwk9d4nv01bjpk36xw54hjgh": {
         "id": "cmwk9d4nv01bjpk36xw54hjgh",
         "title": "Has the Trade History (Tracker) feature been removed from the standalone version?",
