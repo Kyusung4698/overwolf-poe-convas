@@ -523,6 +523,21 @@
         "voteCount": 2,
         "commentCount": 3
     },
+    "cmxf0vzsu01ykpk369iu9imwq": {
+        "id": "cmxf0vzsu01ykpk369iu9imwq",
+        "title": "On-demand screen capture / OCR price overlay for non-copyable UI screens (e.g., Runeshape Combinations)",
+        "body": "Problem:\n\nCurrently, PoE Overlay II's price checking relies on hovering over items and reading copyable clipboard data. However, certain in-game mechanic and reward-selection screens do not expose copyable item text, making it impossible to evaluate prices or compare options without manually looking them up outside the game.\n\nCurrent Example &amp; Future-Proofing:\n\nAn immediate example is the Kalguuran Remnant / Runeshape Combinations UI, where players need to quickly see which rune combination yields the most valuable reward.\n\nMore importantly, this feature is about future-proofing PoE Overlay II. As PoE 2 continues to evolve and introduce new league mechanics, crafting tables, and reward-choice interfaces, there will inevitably be more screens where standard copy-paste price checking simply isn't possible. Building a general-purpose OCR / screen-capture evaluation module would prepare the overlay for both current and future non-copyable UIs instead of being strictly limited to clipboard text.\n\nSuggested Solution:\n\nAdd an optional, hotkey-triggered (on-demand) screen capture / OCR price overlay:\n\n1. The user manually presses a hotkey on a non-copyable UI screen (on-demand rather than continuous background scanning, to stay mindful of GGG's ToS).\n\n2. PoE Overlay II reads the visible text/icons via OCR and matches them against current market prices.\n\n3. Overlay the estimated value directly next to each option, or highlight the highest-value combination/reward.\n\nBonus Request:\n\nPlease consider multi-language OCR support (including Traditional/Simplified Chinese clients) if this feature is explored.\n\nBuilding this as an extensible feature directly into PoE Overlay II would be a major QoL upgrade—both for today's mechanics and future leagues—and would save players from having to rely on separate third-party OCR tools.",
+        "timeAgo": "7 minutes ago",
+        "comments": [],
+        "user": {
+            "name": "Myster Jin"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 1,
+        "commentCount": 0
+    },
     "cmx1rvlga01pypk36lvysbkl7": {
         "id": "cmx1rvlga01pypk36lvysbkl7",
         "title": "PoE2 Campaign timer",
