@@ -40,7 +40,7 @@
         "status": {
             "name": "Open"
         },
-        "voteCount": 31,
+        "voteCount": 32,
         "commentCount": 4
     },
     "cktsbp2f547461map1rrkovz8d": {
@@ -185,21 +185,6 @@
         "voteCount": 6,
         "commentCount": 0
     },
-    "clgj1nu3i09feoj20jv6j2bdp": {
-        "id": "clgj1nu3i09feoj20jv6j2bdp",
-        "title": "divine price placeholder for messages",
-        "body": "l would like to be able to send other players a message containing the divine price listed on poe.ninja. Something like '{latestWhisper} Divine Orbs are currently worth {divinePrice} chaos'.\n\nOr even better would be a button on the trade window that tells the other player the fractional prices displayed in the window, so we can agree on a price before we begin the trade.",
-        "timeAgo": "last year",
-        "comments": [],
-        "user": {
-            "name": "lvlvllvlvllvlvl"
-        },
-        "status": {
-            "name": "Open"
-        },
-        "voteCount": 5,
-        "commentCount": 0
-    },
     "cmcbqmm6e0018of4ow3xvw34i": {
         "id": "cmcbqmm6e0018of4ow3xvw34i",
         "title": "[Planned] Path of Building 2 Support",
@@ -215,7 +200,7 @@
             },
             {
                 "body": "I expect this is going to come after 1.0 launch?",
-                "timeAgo": "14 minutes ago",
+                "timeAgo": "last month",
                 "user": {
                     "name": "Matthew Currie (Joop)"
                 }
@@ -227,8 +212,23 @@
         "status": {
             "name": "Planned"
         },
-        "voteCount": 4,
+        "voteCount": 5,
         "commentCount": 2
+    },
+    "clgj1nu3i09feoj20jv6j2bdp": {
+        "id": "clgj1nu3i09feoj20jv6j2bdp",
+        "title": "divine price placeholder for messages",
+        "body": "l would like to be able to send other players a message containing the divine price listed on poe.ninja. Something like '{latestWhisper} Divine Orbs are currently worth {divinePrice} chaos'.\n\nOr even better would be a button on the trade window that tells the other player the fractional prices displayed in the window, so we can agree on a price before we begin the trade.",
+        "timeAgo": "last year",
+        "comments": [],
+        "user": {
+            "name": "lvlvllvlvllvlvl"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 5,
+        "commentCount": 0
     },
     "cm62vh4bo00k4ih2xw88u51pv": {
         "id": "cm62vh4bo00k4ih2xw88u51pv",
