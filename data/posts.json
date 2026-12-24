@@ -523,6 +523,21 @@
         "voteCount": 2,
         "commentCount": 3
     },
+    "cmy23r2pd02c2pk36au106ai4": {
+        "id": "cmy23r2pd02c2pk36au106ai4",
+        "title": "Hotkey for stash snapshot overlay",
+        "body": "Can the hotkey for \"View In-Game\" overlay in stash tracker tab be implemented? (PoE Overlay II)",
+        "timeAgo": "6 minutes ago",
+        "comments": [],
+        "user": {
+            "name": "Petar Pan"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 1,
+        "commentCount": 0
+    },
     "cmxf0vzsu01ykpk369iu9imwq": {
         "id": "cmxf0vzsu01ykpk369iu9imwq",
         "title": "On-demand screen capture / OCR price overlay for non-copyable UI screens (e.g., Runeshape Combinations)",
