@@ -103,7 +103,7 @@
         "comments": [
             {
                 "body": "Currently the only way to track your private stash in poe 2 is by crawling the trade site under your USERNAME#TAG. If we don't use the \"~price X currencyName\" format, we can't track anything. Even if you put the tab in public mode, nothing shows up listed until you use the pricing format. It's really a temporary workaround.\nYou technically could name them with any type of currency basically. We chose 99 Waystone-tier to limit the number of bots scrapping the listings. It's a workaround using the trade site until GGG implements a proper API endpoint. \nNote that users can't buy your items tho. It's only listed and worst case some bots might contact you.",
-                "timeAgo": "2 months ago",
+                "timeAgo": "last quarter",
                 "user": {
                     "name": "Anonymous #7671"
                 }
@@ -115,7 +115,7 @@
         "status": {
             "name": "Open"
         },
-        "voteCount": 9,
+        "voteCount": 10,
         "commentCount": 1
     },
     "cluy6sk1100a5oz33r58dl6n6": {
