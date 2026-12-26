@@ -230,6 +230,21 @@
         "voteCount": 5,
         "commentCount": 0
     },
+    "cmy23r2pd02c2pk36au106ai4": {
+        "id": "cmy23r2pd02c2pk36au106ai4",
+        "title": "Hotkey for stash snapshot overlay",
+        "body": "Can the hotkey for \"View In-Game\" overlay in stash tracker tab be implemented? (PoE Overlay II)",
+        "timeAgo": "2 days ago",
+        "comments": [],
+        "user": {
+            "name": "Petar Pan"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 4,
+        "commentCount": 0
+    },
     "cm62vh4bo00k4ih2xw88u51pv": {
         "id": "cm62vh4bo00k4ih2xw88u51pv",
         "title": "[Planned] Reset All Hotkeys to Default",
@@ -312,21 +327,6 @@
         },
         "voteCount": 4,
         "commentCount": 3
-    },
-    "cmy23r2pd02c2pk36au106ai4": {
-        "id": "cmy23r2pd02c2pk36au106ai4",
-        "title": "Hotkey for stash snapshot overlay",
-        "body": "Can the hotkey for \"View In-Game\" overlay in stash tracker tab be implemented? (PoE Overlay II)",
-        "timeAgo": "yesterday",
-        "comments": [],
-        "user": {
-            "name": "Petar Pan"
-        },
-        "status": {
-            "name": "Open"
-        },
-        "voteCount": 3,
-        "commentCount": 0
     },
     "cm67pek1o00osih2xh7d74mfz": {
         "id": "cm67pek1o00osih2xh7d74mfz",
