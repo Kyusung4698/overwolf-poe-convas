@@ -538,6 +538,21 @@
         "voteCount": 2,
         "commentCount": 3
     },
+    "cmy4yjv6x02drpk36ni9cg3n4": {
+        "id": "cmy4yjv6x02drpk36ni9cg3n4",
+        "title": "Dedicated Ritual Reward Scan Hotkey for Controller Players (PoE 2)",
+        "body": "I'm using PoE Overlay II Standalone v1.84.0 with the Korean PoE 2 client and a controller.\n\nThe new Ritual Favours price scanner is an amazing feature. However, it works in mouse and keyboard mode but does not work in controller mode.\n\nCould you add a dedicated, customizable hotkey that captures and scans the entire Ritual reward screen without requiring the mouse cursor to hover over the Favours title?\n\nThis would allow controller players to scan all Ritual rewards with a single button press, while keeping the existing individual item price-check hotkey unchanged.\n\nPlease also support the Premium price labels in controller mode. This feature alone would make Premium worth subscribing to for me.\n\nThank you for your great work!",
+        "timeAgo": "7 minutes ago",
+        "comments": [],
+        "user": {
+            "name": "Anonymous #22247"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 1,
+        "commentCount": 0
+    },
     "cmy4g4kjj02dcpk36u4o84sby": {
         "id": "cmy4g4kjj02dcpk36u4o84sby",
         "title": "Add link to craft of exile 2 ",
