@@ -568,21 +568,6 @@
         "voteCount": 1,
         "commentCount": 0
     },
-    "cmy45d8kk02d2pk36vqxyzuu5": {
-        "id": "cmy45d8kk02d2pk36vqxyzuu5",
-        "title": "Gampad friendly",
-        "body": "Hey everyone,\nIs anyone working on making PoE 2 price-checking overlays more gamepad-friendly, or do you have a smooth setup for it?\nWith the 1.0 on-the-fly switching between controller and keyboard/mouse, price checking feels super clunky right now—every time I trigger the overlay, the UI switches modes, causes micro-stutters, or loses item/focus context.\n\n\nwould be much appreciated!",
-        "timeAgo": "5 minutes ago",
-        "comments": [],
-        "user": {
-            "name": "Tony"
-        },
-        "status": {
-            "name": "Open"
-        },
-        "voteCount": 1,
-        "commentCount": 0
-    },
     "cmxf0vzsu01ykpk369iu9imwq": {
         "id": "cmxf0vzsu01ykpk369iu9imwq",
         "title": "On-demand screen capture / OCR price overlay for non-copyable UI screens (e.g., Runeshape Combinations)",
@@ -933,8 +918,16 @@
         "id": "cmfukaqyl004inh3j22pnhdzq",
         "title": "Evaluate feature shows different results when using  a controller vs using a KBM",
         "body": "When using alt-E on a controller, It shows different prices compared to the result when using a keyboard and mouse. Please see below screenshots. These were taken only seconds apart and configured to show results that are listed up to a day ago.\n\n",
-        "timeAgo": "8 minutes ago",
-        "comments": [],
+        "timeAgo": "last year",
+        "comments": [
+            {
+                "body": "Hi Ernie, \nyou checked the item price twice, but with different active modifiers. I assume that’s why you’re getting different results.",
+                "timeAgo": "21 seconds ago",
+                "user": {
+                    "name": "Tony"
+                }
+            }
+        ],
         "user": {
             "name": "ernie bigay"
         },
@@ -942,7 +935,7 @@
             "name": "Open"
         },
         "voteCount": 1,
-        "commentCount": 0
+        "commentCount": 1
     },
     "cmfam8wai0089p850vbd1do1f": {
         "id": "cmfam8wai0089p850vbd1do1f",
@@ -1102,6 +1095,21 @@
         },
         "voteCount": 1,
         "commentCount": 2
+    },
+    "cmy45d8kk02d2pk36vqxyzuu5": {
+        "id": "cmy45d8kk02d2pk36vqxyzuu5",
+        "title": "Gampad friendly",
+        "body": "Hey everyone,\nIs anyone working on making PoE 2 price-checking overlays more gamepad-friendly, or do you have a smooth setup for it?\nWith the 1.0 on-the-fly switching between controller and keyboard/mouse, price checking feels super clunky right now—every time I trigger the overlay, the UI switches modes, causes micro-stutters, or loses item/focus context.\n\n\nwould be much appreciated!",
+        "timeAgo": "yesterday",
+        "comments": [],
+        "user": {
+            "name": "Tony"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 0,
+        "commentCount": 0
     },
     "cmqqw5nuj02opow3jco7nengq": {
         "id": "cmqqw5nuj02opow3jco7nengq",
