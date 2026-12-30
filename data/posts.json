@@ -538,6 +538,21 @@
         "voteCount": 2,
         "commentCount": 3
     },
+    "cmyar6yaz02jbpk369b46l3fi": {
+        "id": "cmyar6yaz02jbpk369b46l3fi",
+        "title": "PoE 2 – Controller Price Check Hotkey Focuses the Search Bar",
+        "body": "Controller Support – Price Check Hotkey Issue\n\nI use the item price check feature by mapping a function key to a controller button.\n\nHowever, when I press the mapped button while the stash or an NPC vendor window is open, the focus moves to the in-game search bar.\n\nPlease fix this issue so that controller users can use the price check feature without the focus switching to the in-game search bar.\n\nThank you!",
+        "timeAgo": "6 minutes ago",
+        "comments": [],
+        "user": {
+            "name": "Anonymous #22247"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 1,
+        "commentCount": 0
+    },
     "cmy4yjv6x02drpk36ni9cg3n4": {
         "id": "cmy4yjv6x02drpk36ni9cg3n4",
         "title": "Dedicated Ritual Reward Scan Hotkey for Controller Players (PoE 2)",
