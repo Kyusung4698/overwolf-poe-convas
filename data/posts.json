@@ -538,6 +538,36 @@
         "voteCount": 2,
         "commentCount": 3
     },
+    "cmycafmdc02kopk36uqazg4m2": {
+        "id": "cmycafmdc02kopk36uqazg4m2",
+        "title": "Question About Premium Recommended Filters and Automatic Application",
+        "body": "I recently purchased Premium and would like to understand how the Recommended Filters feature works.\n\nWhat exactly is the purpose of Recommended Filters?\n\nAre they automatically applied when checking item prices, or do I need to select or enable them manually?\n\nI would also appreciate an explanation of the differences between standard filters and Recommended Filters.\n\nThank you!",
+        "timeAgo": "1 minute ago",
+        "comments": [],
+        "user": {
+            "name": "Anonymous #22247"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 1,
+        "commentCount": 0
+    },
+    "cmycaee8y02khpk36a1esupu8": {
+        "id": "cmycaee8y02khpk36a1esupu8",
+        "title": "Title: Customizable Currency Display for Ritual Rewards",
+        "body": "I really like the Ritual reward price overlay feature, and it's one of the main reasons I purchased Premium.\n\nI've noticed that the displayed currency changes automatically depending on the value of the Ritual rewards. Lower-value rewards are sometimes displayed in Chaos Orbs, while more valuable reward selections are displayed in Divine Orbs.\n\nWhen prices are displayed in Divine Orbs, it becomes difficult to distinguish the value of cheaper items.\n\nCould you please add a preferred currency setting with Auto, Divine, Chaos, and Exalted options?\n\nThank you for your great work!",
+        "timeAgo": "2 minutes ago",
+        "comments": [],
+        "user": {
+            "name": "Anonymous #22247"
+        },
+        "status": {
+            "name": "Open"
+        },
+        "voteCount": 1,
+        "commentCount": 0
+    },
     "cmyar6yaz02jbpk369b46l3fi": {
         "id": "cmyar6yaz02jbpk369b46l3fi",
         "title": "PoE 2 – Controller Price Check Hotkey Focuses the Search Bar",
